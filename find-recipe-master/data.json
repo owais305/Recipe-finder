@@ -1,0 +1,172 @@
+{
+    "foods": [
+        {
+            "id": 1,
+            "name": "Pizza",
+            "category": "Fast Food",
+            "price": 250,
+            "rating": 4.5,
+            "image": "pizza.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Burger",
+            "category": "Fast Food",
+            "price": 120,
+            "rating": 4.2,
+            "image": "burger.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Biryani",
+            "category": "Indian",
+            "price": 180,
+            "rating": 4.8,
+            "image": "biryani.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Dosa",
+            "category": "South Indian",
+            "price": 90,
+            "rating": 4.4,
+            "image": "dosa.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Pasta",
+            "category": "Italian",
+            "price": 200,
+            "rating": 4.3,
+            "image": "pasta.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Sandwich",
+            "category": "Snacks",
+            "price": 80,
+            "rating": 4.0,
+            "image": "sandwich.jpg"
+        },
+        {
+            "id": 7,
+            "name": "Fried Rice",
+            "category": "Chinese",
+            "price": 150,
+            "rating": 4.1,
+            "image": "friedrice.jpg"
+        },
+        {
+            "id": 8,
+            "name": "Manchurian",
+            "category": "Chinese",
+            "price": 160,
+            "rating": 4.2,
+            "image": "manchurian.jpg"
+        },
+        {
+            "id": 10,
+            "name": "Samosa",
+            "category": "Snacks",
+            "price": 25,
+            "rating": 4.7,
+            "image": "samosa.jpg"
+        },
+        {
+            "id": 11,
+            "name": "Burger",
+            "category": "Fast Food",
+            "price": 100,
+            "rating": 4.2,
+            "image": "burger-2.jpg"
+        },
+        {
+            "id": 12,
+            "name": "Burger",
+            "category": "Fast Food",
+            "price": 100,
+            "rating": 4.2,
+            "image": "burger-1.jpg"
+        },
+        {
+            "id": 13,
+            "name": "Samosa",
+            "category": "Snacks",
+            "price": 25,
+            "rating": 4.7,
+            "image": "samosa-2.jpg"
+        },
+        {
+            "id": 14,
+            "name": "Samosa",
+            "category": "Snacks",
+            "price": 25,
+            "rating": 4.7,
+            "image": "samosa-1.jpg"
+        },
+        {
+            "id": 15,
+            "name": "Manchurian",
+            "category": "Chinese",
+            "price": 160,
+            "rating": 4.2,
+            "image": "manchuria-2.jpg"
+        },
+        {
+            "id": 16,
+            "name": "Manchurian",
+            "category": "Chinese",
+            "price": 160,
+            "rating": 4.2,
+            "image": "manchurian-1.jpg"
+        },
+        {
+            "id": 18,
+            "name": "Fried Rice",
+            "category": "Chinese",
+            "price": 100,
+            "rating": 4.1,
+            "image": "friedrice-2.jpg"
+        },
+        {
+            "id": 19,
+            "name": "Fried Rice",
+            "category": "Chinese",
+            "price": 60,
+            "rating": 4.1,
+            "image": "friedrice-1.jpg"
+        },
+        {
+            "id": 20,
+            "name": "Biryani",
+            "category": "Indian",
+            "price": 180,
+            "rating": 4.8,
+            "image": "biryani-2.jpg"
+        },
+        {
+            "id": 21,
+            "name": "Biryani",
+            "category": "Indian",
+            "price": 180,
+            "rating": 4.8,
+            "image": "biryani-1.jpg"
+        },
+        {
+            "id": 22,
+            "name": "Pasta",
+            "category": "Italian",
+            "price": 200,
+            "rating": 4.3,
+            "image": "pasta-2.jpg"
+        },
+        {
+            "id": 23,
+            "name": "Pasta",
+            "category": "Italian",
+            "price": 200,
+            "rating": 4.3,
+            "image": "pasta-1.jpg"
+        }
+    ]
+}
